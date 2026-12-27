@@ -33,6 +33,18 @@ if (contactForm) {
   contactForm.addEventListener("submit", async (event) => {
     event.preventDefault();
 
+    const interests = Array.from(contactForm.querySelectorAll('[name="interest"]:checked'))
+      .map((input) => input.value);
+
+    if (!interests.length) {
+      if (feedback) {
+        feedback.textContent = "Please select at least one service or opportunity.";
+        feedback.style.color = "#a12f28";
+      }
+      contactForm.querySelector('[name="interest"]').focus();
+      return;
+    }
+
     if (submitBtn) {
       submitBtn.disabled = true;
       submitBtn.textContent = "Sending...";
@@ -45,7 +57,7 @@ if (contactForm) {
       from_email: "darlington@darlingtonsayee.com",
       reply_to: contactForm.querySelector('[name="email"]').value,
       to_email: "darlington@darlingtonsayee.com",
-      interest: contactForm.querySelector('[name="interest"]').value,
+      interest: interests.join(", "),
       message: contactForm.querySelector('[name="message"]').value
     };
 

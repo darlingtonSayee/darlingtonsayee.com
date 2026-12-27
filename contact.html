@@ -22,7 +22,19 @@
         <form class="preview-form" data-contact-form>
           <label>Full name<input name="name" required></label>
           <label>Email address<input name="email" type="email" required></label>
-          <label>Service or opportunity<select name="interest" required><option value="">Select one</option><option>QuickBooks Setup or Cleanup</option><option>Monthly Bookkeeping</option><option>Payroll Support and Reporting</option><option>FP&amp;A and Financial Data Analysis</option><option>QuickBooks and Accounting Training</option><option>Employment Opportunity</option><option>General Inquiry</option></select></label>
+          <fieldset class="service-options">
+            <legend>What can I help you with?</legend>
+            <p class="muted">Select all that apply.</p>
+            <div class="service-options-grid">
+              <label class="service-option"><input type="checkbox" name="interest" value="QuickBooks Setup or Cleanup"><span>QuickBooks setup or cleanup</span></label>
+              <label class="service-option"><input type="checkbox" name="interest" value="Monthly Bookkeeping"><span>Monthly bookkeeping</span></label>
+              <label class="service-option"><input type="checkbox" name="interest" value="Payroll Support and Reporting"><span>Payroll support and reporting</span></label>
+              <label class="service-option"><input type="checkbox" name="interest" value="FP&A and Financial Data Analysis"><span>FP&amp;A and financial data analysis</span></label>
+              <label class="service-option"><input type="checkbox" name="interest" value="QuickBooks and Accounting Training"><span>QuickBooks and accounting training</span></label>
+              <label class="service-option"><input type="checkbox" name="interest" value="Employment Opportunity"><span>Employment opportunity</span></label>
+              <label class="service-option"><input type="checkbox" name="interest" value="General Inquiry"><span>General inquiry</span></label>
+            </div>
+          </fieldset>
           <label>What do you need help with?<textarea name="message" rows="5" required></textarea></label>
           <p class="muted">Please leave out passwords, account numbers and financial documents.</p>
           <button class="button" type="submit">Send Message</button><p data-form-feedback aria-live="polite"></p>
@@ -34,7 +46,7 @@
     <div class="wrap footer-grid">
       <div class="footer-brand">
         <a class="identity" href="index.html"><img src="assets/media/darlington-portrait.jpg" alt=""><span>Darlington Sayee<small>Finance &amp; Accounting Expert</small></span></a>
-        <p>Professional portfolio for finance, bookkeeping, QuickBooks, and social media management.</p>
+        <p>Professional portfolio for bookkeeping, QuickBooks, financial reporting, and analysis.</p>
       </div>
       <div><h2>Pages</h2>
         <a href="about.html">Portfolio</a>
