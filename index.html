@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Darlington Sayee is an accounting and finance professional focused on bookkeeping, payroll, FP&A and data analytics. Explore services, portfolio work and career opportunities.">
+  <meta name="description" content="Darlington Sayee is an accounting and finance professional focused on bookkeeping, payroll, FP&amp;A and data analytics. Explore services, portfolio work and career opportunities.">
   <link rel="canonical" href="https://darlingtonsayee.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Darlington Sayee | Accounting &amp; Finance Professional">
@@ -13,87 +13,114 @@
   <meta property="og:image:alt" content="Darlington Sayee in a black shirt">
   <meta name="twitter:card" content="summary_large_image">
   <title>Darlington Sayee | Accounting &amp; Finance Professional</title>
-  <link rel="stylesheet" href="assets/preview.css">
+  <style>
+    :root { color-scheme: light; --navy: #173d60; --blue: #1f5c91; --ink: #192a3a; --body: #4d5c69; --line: #d9e0e6; --wash: #edf3f8; --paper: #f4f6f8; --white: #fff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--body); font: 16px/1.5 "Segoe UI", Arial, sans-serif; }
+    a { color: var(--blue); text-decoration: none; }
+    .topbar { background: var(--white); border-bottom: 1px solid var(--line); }
+    .topbar-inner { width: min(100% - 28px, 1120px); min-height: 64px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { flex: 0 0 auto; color: var(--ink); font-weight: 700; }
+    .site-nav { display: flex; align-items: center; justify-content: center; gap: 18px; }
+    .site-nav a { color: var(--body); font-size: 14px; }
+    .site-nav a[aria-current] { color: var(--ink); font-weight: 700; }
+    .top-action { flex: 0 0 auto; padding: 7px 13px; border: 1px solid var(--blue); border-radius: 20px; font-size: 14px; font-weight: 700; }
+    main { width: min(100% - 24px, 1120px); margin: 16px auto 40px; display: grid; gap: 12px; }
+    .profile { overflow: hidden; background: var(--white); border: 1px solid var(--line); border-radius: 10px; }
+    .banner { min-height: 155px; padding: 22px; display: flex; flex-direction: column; justify-content: center; background: var(--navy); color: var(--white); }
+    .banner-label { margin-bottom: 7px; color: #c8d9e9; font-size: 12px; font-weight: 700; }
+    .banner h1 { max-width: 15ch; margin: 0; color: var(--white); font-size: 30px; line-height: 1.12; }
+    .banner p { margin: 9px 0 0; color: #e7eff6; font-size: 14px; }
+    .identity { padding: 18px 20px 20px; display: grid; grid-template-columns: 78px minmax(0, 1fr); align-items: center; gap: 14px; }
+    .portrait { width: 78px; height: 78px; border: 3px solid var(--white); border-radius: 50%; object-fit: cover; object-position: center 35%; }
+    .identity h2 { margin: 0 0 3px; color: var(--ink); font-size: 23px; line-height: 1.2; }
+    .headline { margin: 0; color: var(--ink); font-weight: 600; }
+    .subline { margin: 4px 0 0; font-size: 14px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+    .identity .actions { grid-column: 1 / -1; margin-top: 2px; }
+    .button { min-height: 42px; padding: 9px 15px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--blue); border-radius: 24px; background: var(--blue); color: var(--white); font-weight: 700; }
+    .button.secondary { background: var(--white); color: var(--blue); }
+    .section { min-width: 0; padding: 18px 20px; background: var(--white); border: 1px solid var(--line); border-radius: 10px; }
+    .section h2 { margin: 0 0 9px; color: var(--ink); font-size: 19px; }
+    .section p { margin: 0; }
+    .section p + p { margin-top: 10px; }
+    .service-list { display: grid; }
+    .service-list a { padding: 11px 0; display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--line); font-weight: 600; }
+    .service-list a:last-child { border-bottom: 0; }
+    .facts { display: grid; gap: 11px; }
+    .fact { padding-left: 12px; border-left: 3px solid var(--blue); }
+    .fact strong { display: block; color: var(--ink); font-size: 14px; }
+    .fact span { font-size: 14px; }
+    .faq-label { margin-bottom: 7px !important; color: var(--blue); font-size: 12px; font-weight: 700; }
+    .faq details { padding: 13px 0; border-top: 1px solid var(--line); }
+    .faq summary { color: var(--ink); font-weight: 700; cursor: pointer; }
+    .faq details p { margin-top: 8px; }
+    .site-footer { padding: 22px 0 28px; background: #e9edf0; border-top: 1px solid var(--line); }
+    .footer-grid { width: min(100% - 28px, 1120px); margin: 0 auto; display: grid; grid-template-columns: 1.3fr 0.8fr 1fr; gap: 24px; }
+    .footer-grid h2 { margin: 0 0 10px; color: var(--ink); font-size: 15px; }
+    .footer-brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 700; }
+    .footer-brand img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+    .footer-brand small { display: block; color: var(--body); font-size: 12px; font-weight: 500; }
+    .footer-copy { margin: 12px 0 0; font-size: 14px; }
+    .footer-links, .footer-contact { display: grid; gap: 7px; justify-items: start; font-size: 14px; }
+    .footer-contact a, .footer-links a { overflow-wrap: anywhere; }
+    @media (max-width: 720px) {
+      .topbar-inner { min-height: 0; padding-block: 10px 0; flex-wrap: wrap; gap: 8px 12px; }
+      .site-nav { order: 3; width: 100%; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; padding: 7px 0 9px; border-top: 1px solid var(--line); }
+      .site-nav a { min-height: 34px; display: flex; align-items: center; justify-content: center; font-size: 12px; }
+      .top-action { margin-left: auto; padding: 6px 10px; font-size: 13px; }
+    }
+    @media (min-width: 800px) {
+      main { margin-top: 24px; grid-template-columns: minmax(0, 1.55fr) minmax(285px, 0.85fr); grid-template-areas: "profile services" "about highlights" "faq faq"; align-items: start; gap: 16px; }
+      .profile { grid-area: profile; }
+      .about { grid-area: about; }
+      .services { grid-area: services; }
+      .highlights { grid-area: highlights; }
+      .faq { grid-area: faq; }
+      .banner { min-height: 180px; padding-inline: 28px; }
+      .banner h1 { font-size: 38px; }
+      .identity, .section { padding-inline: 26px; }
+      .identity { grid-template-columns: 92px minmax(0, 1fr); }
+      .portrait { width: 92px; height: 92px; }
+    }
+    @media (max-width: 720px) { .footer-grid { grid-template-columns: 1fr; gap: 18px; } }
+  </style>
 </head>
 <body>
-  <header class="header">
-    <div class="wrap nav">
-      <a class="identity" href="index.html"><img src="assets/media/darlington-portrait.jpg" alt=""><span>Darlington Sayee<small>Accounting &amp; Finance</small></span></a>
-      <nav aria-label="Main navigation">
-        <a aria-current="page" href="index.html">Home</a><a href="about.html">Portfolio</a><a href="services.html">Services</a><a href="blog.html">Insights</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/in/darlingtonsayee/">Connect on LinkedIn</a>
-      </nav>
-      <a class="button" href="contact.html#consultation">Book a Call</a>
-    </div>
-  </header>
+  <header class="topbar"><div class="topbar-inner">
+    <a class="brand" href="https://darlingtonsayee.com/">Darlington Sayee</a>
+    <nav class="site-nav" aria-label="Main navigation"><a aria-current="page" href="https://darlingtonsayee.com/">Home</a><a href="https://darlingtonsayee.com/about.html">Portfolio</a><a href="https://darlingtonsayee.com/services.html">Services</a><a href="https://darlingtonsayee.com/blog.html">Insights</a><a href="https://darlingtonsayee.com/contact.html">Contact</a></nav>
+    <a class="top-action" href="https://www.linkedin.com/in/darlingtonsayee/">Connect on LinkedIn</a>
+  </div></header>
   <main>
-    <section class="wrap hero">
-      <div class="hero-copy">
-        <p class="hero-name">Darlington Sayee</p>
-        <h1>Accounting &amp; Finance Professional</h1>
-        <ul class="hero-specialties" aria-label="Professional specialties">
-          <li>Bookkeeping &amp; Payroll</li><li>FP&amp;A</li><li>Data Analytics</li>
-        </ul>
-        <div class="hero-info">
-          <p class="hero-purpose">I help businesses get clear, reliable books and use their numbers to make better decisions.</p>
-          <div class="hero-summary-grid">
-            <article class="hero-summary-block"><h2>Bookkeeping that brings clarity</h2><p>QuickBooks bookkeeping and financial reporting for small businesses in the U.S., Canada and Africa.</p></article>
-            <article class="hero-summary-block"><h2>Open to finance opportunities</h2><p>I welcome in-person, hybrid and remote roles in accounting and finance.</p></article>
-          </div>
-        </div>
-        <div class="actions"><a class="button" href="contact.html#consultation">Discuss an opportunity</a><a class="button secondary" href="#work">See my work</a></div>
+    <section class="profile" aria-labelledby="profile-name">
+      <div class="banner"><span class="banner-label">Finance · Bookkeeping · Reporting · Payroll · Accounting</span><h1>Accounting &amp; Finance Professional</h1><p>QuickBooks ProAdvisor · FP&amp;A · Data Analytics</p></div>
+      <div class="identity">
+        <img class="portrait" src="assets/media/darlington-portrait.jpg" alt="Darlington Sayee">
+        <div><h2 id="profile-name">Darlington Sayee</h2><p class="headline">I help small businesses understand their numbers and make confident decisions.</p><p class="subline">Rwanda · Supporting businesses across Africa, the U.S. and Canada</p></div>
+        <div class="actions"><a class="button" href="https://calendly.com/darlingtonsayee8/discovery-call" target="_blank" rel="noopener noreferrer">Book an appointment</a><a class="button secondary" href="https://darlingtonsayee.com/contact.html#contact-form">Send a message</a><a class="button secondary" href="https://darlingtonsayee.com/accounting-portfolio-project.html">See my work</a></div>
       </div>
-      <figure class="portrait"><img src="assets/media/darlington-portrait.jpg" alt="Darlington Sayee in a black shirt"><figcaption>Darlington Sayee</figcaption></figure>
     </section>
-    <section class="proof"><div class="wrap proof-inner"><strong>QuickBooks ProAdvisor</strong><span>Intuit Bookkeeping &amp; Payroll certifications</span><span>Bookkeeping experience with Your Book Team</span></div></section>
-    <section class="wrap section" id="work">
-      <p class="eyebrow">Selected work</p><h2>From records to decisions</h2>
-      <article class="project-feature">
-        <div><p class="eyebrow">Featured project · Educational case study</p><h3>Accounting &amp; Financial Analysis Portfolio Project</h3>
-          <p>Follow the Playtime, Inc. case from journal entries and financial statements through cash budgeting and management decisions.</p>
-          <a class="button" href="accounting-portfolio-project.html">Explore the project</a>
-        </div>
-        <div class="project-stat"><span>Project scope</span><strong>6 work areas</strong><small>Accounting through decision analysis</small></div>
-      </article>
-    </section>
-    <section class="band"><div class="wrap section"><p class="eyebrow">Services</p><h2>Finance support at each stage</h2><div class="service-list">
-      <a href="services.html#cleanup">QuickBooks setup, cleanup &amp; controls <span>→</span></a><a href="services.html#monthly">Monthly bookkeeping, payroll support &amp; reporting <span>→</span></a><a href="services.html#fpna">FP&amp;A &amp; financial data analysis <span>→</span></a><a href="services.html#training">QuickBooks &amp; accounting training <span>→</span></a>
-    </div></div></section>
-    <section class="wrap section" id="about-me"><p class="eyebrow">About me</p><h2>My journey in accounting and finance</h2>
-      <p class="lead">I graduated with a BBA in Finance from the University of Lay Adventists of Kigali in September 2026. My work has taken me from financial administration and bookkeeping to finance leadership, budgeting and reporting.</p>
-      <p class="hero-intro">With Your Book Team, I worked on QuickBooks reconciliations, payroll records and monthly reports. At John Kiss Publishing, I helped lead financial planning and trained 6+ finance and accounting assistants from the United States, Kenya and Nigeria.</p>
-      <div class="actions"><a class="button secondary" href="about.html">Explore my portfolio</a><a href="https://www.linkedin.com/in/darlingtonsayee/">LinkedIn profile</a></div>
-    </section>
-    <section class="band" id="faq"><div class="wrap section faq"><p class="eyebrow">Questions &amp; answers</p><h2>Frequently asked questions</h2>
+    <section class="section about"><h2>About me</h2><p>I’m Darlington, an accounting and finance professional who enjoys making the numbers clear and useful. I help business owners keep their books organized, understand what the reports are saying and decide what to do next.</p><p>I earned my BBA in Finance from the University of Lay Adventists of Kigali in September 2026. At Your Book Team, I supported QuickBooks reconciliations, payroll records and monthly reporting. At John Kiss Publishing, I contributed to financial planning and trained 6+ Finance and Accounting Assistants from the United States, Kenya and Nigeria.</p><p>My full-time missionary service also helped me build patience, follow-through and the ability to work with people from different backgrounds.</p></section>
+    <section class="section services"><h2>Services</h2><div class="service-list"><a href="https://darlingtonsayee.com/services.html#cleanup">QuickBooks setup and cleanup <span>›</span></a><a href="https://darlingtonsayee.com/services.html#monthly">Monthly bookkeeping and reporting <span>›</span></a><a href="https://darlingtonsayee.com/services.html#fpna">FP&amp;A and financial analysis <span>›</span></a><a href="https://darlingtonsayee.com/services.html#training">QuickBooks and accounting training <span>›</span></a></div><div class="actions"><a class="button" href="https://darlingtonsayee.com/services.html">All services</a></div></section>
+    <section class="section highlights"><h2>Profile highlights</h2><div class="facts"><div class="fact"><strong>Education</strong><span>BBA in Finance · September 2026</span></div><div class="fact"><strong>QuickBooks</strong><span>QuickBooks ProAdvisor</span></div><div class="fact"><strong>Team development</strong><span>Trained 6+ finance assistants across three countries</span></div><div class="fact"><strong>Career opportunities</strong><span>Open to in-person, hybrid and remote finance roles</span></div></div><div class="actions"><a class="button secondary" href="https://darlingtonsayee.com/about.html">More about me</a></div></section>
+    <section class="section faq"><p class="faq-label">Questions &amp; answers</p><h2>Frequently asked questions</h2>
       <details><summary>What accounting services do you offer?</summary><p>I provide QuickBooks setup and cleanup, monthly bookkeeping, payroll record support, financial reporting, forecasting and accounting training.</p></details>
-      <details><summary>Who do you work with?</summary><p>I support small businesses, individuals and teams that need organized records or clearer financial reporting. We can discuss your needs on a call.</p></details>
+      <details><summary>Who do you work with?</summary><p>I support small businesses, individuals and teams that need organized records or clearer financial reporting, including clients in Africa, the U.S. and Canada.</p></details>
       <details><summary>Can you catch up my QuickBooks books?</summary><p>Yes. I review the periods and accounts involved, categorize transactions, reconcile balances and document questions that need your input.</p></details>
-      <details><summary>What is included in monthly bookkeeping?</summary><p>Typical work includes transaction coding, bank and card reconciliations, journal entries, AP and AR review, and monthly financial reports.</p></details>
+      <details><summary>What is included in monthly bookkeeping?</summary><p>Typical work includes transaction coding, bank and card reconciliations, journal entries, accounts payable and receivable review, and monthly financial reports.</p></details>
       <details><summary>Do you provide payroll support?</summary><p>I can organize payroll records and reconcile payroll entries with the books. Payroll tax filing and tax advice are outside this service.</p></details>
-      <details><summary>Can you help with budgets and cash-flow forecasts?</summary><p>Yes. I can build budgets and forecasts, compare actual results with plans and explain the assumptions behind the numbers.</p></details>
+      <details><summary>Can you help with budgets and cash-flow forecasts?</summary><p>Yes. I can build budgets and forecasts, compare actual results with plans, and explain the assumptions behind the numbers.</p></details>
       <details><summary>What financial reports will I receive?</summary><p>Depending on the agreed scope, you may receive a profit and loss statement, balance sheet and management summary highlighting important changes.</p></details>
       <details><summary>Do you offer QuickBooks training?</summary><p>Yes. I offer practical one-on-one and team sessions on bookkeeping workflows, reconciliations and reporting.</p></details>
-      <details><summary>Can we work together remotely or in person?</summary><p>I welcome discussions with businesses in Africa, the U.S., Canada and elsewhere. I’m also open to in-person, hybrid and remote roles. We can discuss the location and working arrangements for your opportunity.</p></details>
-      <details><summary>How do I get started?</summary><p><a href="contact.html#consultation">Book a call</a> or <a href="contact.html#contact-form">send a message</a> with the service you need and the period you want covered.</p></details>
-    </div></section>
+      <details><summary>Can we work together remotely or in person?</summary><p>I welcome conversations with businesses in Africa, the U.S., Canada and elsewhere. We can discuss the location and working arrangement for your project or role.</p></details>
+      <details><summary>How do I get started?</summary><p><a href="https://calendly.com/darlingtonsayee8/discovery-call">Book an appointment</a> or <a href="https://darlingtonsayee.com/contact.html#contact-form">send a message</a> with the service you need and the period you want covered.</p></details>
+    </section>
   </main>
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div class="footer-brand">
-        <a class="identity" href="index.html"><img src="assets/media/darlington-portrait.jpg" alt=""><span>Darlington Sayee<small>Finance &amp; Accounting Expert</small></span></a>
-        <p>Professional portfolio for bookkeeping, QuickBooks, financial reporting, and analysis.</p>
-      </div>
-      <div><h2>Pages</h2>
-        <a href="about.html">Portfolio</a>
-        <a href="services.html">Services</a>
-        <a href="blog.html">Insights</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div><h2>Contact</h2>
-        <a href="mailto:darlington@darlingtonsayee.com">darlington@darlingtonsayee.com</a>
-        <a href="tel:+250793364750">+250 793 364 750</a>
-        <a href="https://www.linkedin.com/in/darlingtonsayee/">LinkedIn</a>
-      </div>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="footer-grid">
+    <div><a class="footer-brand" href="https://darlingtonsayee.com/"><img src="assets/media/darlington-portrait.jpg" alt=""><span>Darlington Sayee<small>Finance &amp; Accounting Expert</small></span></a><p class="footer-copy">Professional portfolio for bookkeeping, QuickBooks, financial reporting, and analysis.</p></div>
+    <div><h2>Pages</h2><nav class="footer-links" aria-label="Footer navigation"><a href="https://darlingtonsayee.com/about.html">Portfolio</a><a href="https://darlingtonsayee.com/services.html">Services</a><a href="https://darlingtonsayee.com/blog.html">Insights</a><a href="https://darlingtonsayee.com/contact.html">Contact</a></nav></div>
+    <div><h2>Contact</h2><div class="footer-contact"><a href="mailto:darlington@darlingtonsayee.com">darlington@darlingtonsayee.com</a><a href="tel:+250793364750">+250 793 364 750</a><a href="https://www.linkedin.com/in/darlingtonsayee/">LinkedIn</a></div></div>
+  </div></footer>
 </body>
 </html>
