@@ -61,7 +61,20 @@ if (contactForm) {
       message: contactForm.querySelector('[name="message"]').value
     };
 
+    const mailBody = [
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      `Services: ${formData.interest}`,
+      "",
+      formData.message
+    ].join("\n");
+    const mailtoUrl = `mailto:${formData.to_email}?subject=${encodeURIComponent(`Website inquiry from ${formData.name}`)}&body=${encodeURIComponent(mailBody)}`;
+
     try {
+      if (!window.emailjs) {
+        throw new Error("EmailJS did not load");
+      }
+
       await emailjs.send("service_c4wc9qw", "template_18rkz4d", formData);
 
       if (feedback) {
@@ -71,8 +84,13 @@ if (contactForm) {
       contactForm.reset();
     } catch (error) {
       if (feedback) {
-        feedback.textContent = "Something went wrong. Please try again.";
-        feedback.style.color = "red";
+        feedback.replaceChildren();
+        feedback.append("I couldn’t send this automatically. Your message is still here. ");
+        const emailFallback = document.createElement("a");
+        emailFallback.href = mailtoUrl;
+        emailFallback.textContent = "Open a prefilled email";
+        feedback.append(emailFallback);
+        feedback.style.color = "#a12f28";
       }
       console.error("EmailJS error:", error);
     } finally {
